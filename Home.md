@@ -2,6 +2,10 @@ Welcome to the DigiPet wiki!
 
 3D digital pet application for mobile devices (Android).
 
+### [Pets](https://github.com/rrrobi/DigiPet/wiki/Pets)
+
+ 
+
 **Game Flow**
 1. Choose and name Pet.
 2. Enter pet 'Island', place bed + food bowl.
