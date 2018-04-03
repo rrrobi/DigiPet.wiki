@@ -3,12 +3,12 @@
 
 
 ### Animations
-|---|---|
-|Walk|---|
-|Run|---|
-|Eat|---|
-|Sleep|---|
-|Die|---|
-|Happy action|---|
-|Sad action|---|
+| --- | --- |
+| Walk | --- |
+| Run | --- |
+| Eat | --- |
+| Sleep | --- |
+| Die | --- |
+| Happy action | --- |
+| Sad action | --- |
 
