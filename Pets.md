@@ -3,6 +3,7 @@
 
 
 ### Animations
+| Animation | Description |
 | --- | --- |
 | Walk | --- |
 | Run | --- |
