@@ -2,7 +2,7 @@
 
 
 
-###**Animations**
+### Animations
 |---|---|
 |Walk|---|
 |Run|---|
