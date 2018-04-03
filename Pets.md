@@ -2,12 +2,13 @@
 
 
 
-**Animations**
-Walk
-Run
-Eat
-Sleep
-Die
-Happy action
-Sad action
+###**Animations**
+|---|---|
+|Walk|---|
+|Run|---|
+|Eat|---|
+|Sleep|---|
+|Die|---|
+|Happy action|---|
+|Sad action|---|
 
