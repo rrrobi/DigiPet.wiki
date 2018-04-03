@@ -4,7 +4,7 @@ Welcome to the DigiPet wiki!
 
 ### [Pets](https://github.com/rrrobi/DigiPet/wiki/Pets)
 
-Variety of pets TBC
+The focus of the application, this is was you must look after and keep happy and healthy.
 
 ### Game Flow
 1. Choose and name Pet.
