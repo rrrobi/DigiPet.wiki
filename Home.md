@@ -4,9 +4,9 @@ Welcome to the DigiPet wiki!
 
 ### [Pets](https://github.com/rrrobi/DigiPet/wiki/Pets)
 
- 
+Variety of pets TBC
 
-**Game Flow**
+### Game Flow
 1. Choose and name Pet.
 2. Enter pet 'Island', place bed + food bowl.
 3. Feed when hungry.
