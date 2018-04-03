@@ -1,6 +1,8 @@
-**Pets Available**
+### Pets Available
 
-
+The Available Pets are yet to be Determined, current requests include:
+* Turtle
+* Leek Vegetable (Long story, No Animation required)
 
 ### Animations
 | Animation | Description | Priority |
